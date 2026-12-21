@@ -114,10 +114,10 @@ One pnpm workspace, two Next.js apps, one FastAPI service and one Go service, wi
 
 | Layer | Technology (pinned) | Where |
 | --- | --- | --- |
-| Languages | Python 3.12, TypeScript 5.9.3, Go 1.26.10, SQL, Bash | `backend/`, `apps/`, `services/realtime/`, `scripts/` |
+| Languages | Python 3.12, TypeScript 5.9.3, Go 1.26.12, SQL, Bash | `backend/`, `apps/`, `services/realtime/`, `scripts/` |
 | API framework | FastAPI 0.143.2, Pydantic 2.14.1, SQLAlchemy 2.1.4 (async), asyncpg 0.32.0, Alembic 1.20.0, Uvicorn 0.54.0 | `backend/` |
 | Web framework | Next.js 16.4.2 (App Router, server actions, route handlers), React 19.3.1, TypeScript 5.9.3, Tailwind CSS 4.3.3, Better Auth 1.7.10, TanStack Query 5.104.2, zod 4.6.7 | `apps/booking/`, `apps/admin/`, `packages/ui/`, `packages/api/` |
-| Live feed | Go 1.26.10, pgx v5.11.0, jsonschema v6.0.3, server-sent events | `services/realtime/` |
+| Live feed | Go 1.26.12, pgx v5.11.0, jsonschema v6.0.3, server-sent events | `services/realtime/` |
 | Data | Neon PostgreSQL 17, a partial unique index, the `clinic_owner` / `clinic_app` / `clinic_realtime` roles, Alembic expand-only migrations | `backend/migrations/`, `infra/terraform/` |
 | Cloud | Google Cloud `us-east4` (Cloud Run, Cloud Run Jobs, Artifact Registry, Secret Manager, IAM, Workload Identity Federation, Cloud Logging, Cloud Monitoring), Vercel, Neon, Ably, Resend, reCAPTCHA Enterprise | `infra/`, `.circleci/` |
 | IaC and local runtime | Terraform 1.5.7 with the Google provider `~> 6.0` (GCP and billing budgets), Docker, Compose, `infra/bootstrap.sh` | `infra/terraform/`, `infra/billing/`, `docker-compose.yml` |
