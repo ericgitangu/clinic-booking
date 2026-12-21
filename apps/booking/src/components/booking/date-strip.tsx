@@ -26,6 +26,7 @@ export function DateStrip({
                 <li key={d} className="shrink-0">
                   <Link
                     href={`${basePath}?date=${d}`}
+                    rel="nofollow"
                     aria-current={on ? "date" : undefined}
                     className={
                       "flex min-h-16 w-16 flex-col items-center justify-center rounded-xl border text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring " +
