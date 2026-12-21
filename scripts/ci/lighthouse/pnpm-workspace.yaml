@@ -18,6 +18,9 @@ overrides:
   # GHSA-27r3-jxmh-p828: express 4.22.3 still resolves body-parser 1.20.8. 1.20.9 is
   # semver-compatible with the express range and fixes the trailing-bytes DoS.
   body-parser: '>=1.20.9 <2'
+  # GHSA-37g9-w4hg-h9qr (ws). Patched on both lines that Lighthouse CI's tree pulls in.
+  ws@^7: '>=7.5.14 <8'
+  ws@^8: '>=8.23.0 <9'
 # TECH DEBT, dated 2026-10-18: extract-zip (<=2.0.1, no patched release) has two high advisories,
 # GHSA-jmr9-qjv8-65gv and GHSA-7pqw-9j4j-h8q3, both about malicious zip archives. It is reached only
 # through puppeteer-core's browser downloader, which Lighthouse CI never calls here: it is given a

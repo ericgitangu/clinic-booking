@@ -50,6 +50,10 @@ describe("search and sharing metadata", () => {
     expect(rule.disallow).toEqual(
       expect.arrayContaining(["/api/", "/admin", "/auth", "/cron"]),
     );
+    // Time and day variants of a doctor page are per-request renders, not content.
+    expect(rule.disallow).toEqual(
+      expect.arrayContaining(["/book/*/details", "/book/*?", "/appointments"]),
+    );
     expect(r.sitemap).toBe(`${SITE.url}/sitemap.xml`);
   });
 

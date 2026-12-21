@@ -42,6 +42,7 @@ export const SlotLinks = memo(function SlotLinks({
               {c.state === "free" ? (
                 <Link
                   href={detailsHref(doctorId, c.starts_at)}
+                  rel="nofollow"
                   className="slot-chip-label flex min-h-14 flex-col items-center justify-center rounded-lg border border-border bg-card px-1 text-center text-base font-semibold motion-safe:transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   <span>{time}</span>
