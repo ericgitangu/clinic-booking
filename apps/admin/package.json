@@ -16,7 +16,7 @@
     "@clinic/api": "workspace:*",
     "@clinic/ui": "workspace:*",
     "@tailwindcss/postcss": "^4.3.3",
-    "better-auth": "^1.7.10",
+    "better-auth": "^1.7.16",
     "lucide-react": "^1.58.0",
     "next": "16.4.5",
     "postcss": "^8.5.30",
