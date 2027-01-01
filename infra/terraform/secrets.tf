@@ -1,5 +1,11 @@
 # Secret CONTAINERS only; versions are added out-of-band by the Neon runbook
 # (printf %s "$URL" | gcloud secrets versions add ...). No secret values in Terraform/state.
+#
+# Replacing a value: every version not destroyed is billed, so add it with gcloud,
+# release through CircleCI (traffic is pinned to a revision, so the running one
+# does not count as proof), then destroy the superseded version:
+#   scripts/gcp/rotate-secret.sh NAME --project sil-clinic-booking --prune-only \
+#     --verify 'COMMAND that fails if the new value does not work'
 resource "google_secret_manager_secret" "database_url_app" {
   secret_id = "clinic-database-url-app"
   replication {
